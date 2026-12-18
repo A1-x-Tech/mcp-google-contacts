@@ -86,7 +86,7 @@ export function registerContactTools(server: McpServer, client: GoogleContactsCl
       title: "Get a contact",
       annotations: READ_ONLY,
       description:
-        'Fetches one contact by resource name ("people/c...", or "people/me" for the signed-in user\'s own profile) with an explicit field mask. Returns a Person with resourceName, etag and the requested person_fields (default names, emailAddresses, phoneNumbers, organizations, memberships). The etag in the result is what update_contact needs to change this contact safely; memberships list the contact\'s groups as contactGroups/<id> resource names.',
+        'Fetches one contact by resource name ("people/c..." from list_contacts, search_contacts or create_contact) with an explicit field mask. Returns a Person with resourceName, etag and the requested person_fields (default names, emailAddresses, phoneNumbers, organizations, memberships). The etag in the result is what update_contact needs to change this contact safely; memberships list the contact\'s groups as contactGroups/<id> resource names.',
       inputSchema: {
         resource_name: personResourceNameSchema(),
         person_fields: personFieldsSchema().optional(),

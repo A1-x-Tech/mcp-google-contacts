@@ -8,7 +8,7 @@ Technical name: `get_contact`
 
 > I want to read one contact's details.
 
-Fetches one person (`people/c...` from list/search results, or `people/me` for the authenticated user's own profile) with exactly the fields you ask for.
+Fetches one contact (`people/c...` from list/search results) with exactly the fields you ask for.
 
 ## When to use it
 
@@ -16,7 +16,7 @@ Use it to read fields the compact default mask omits (addresses, birthdays, note
 
 ## What to provide
 
-- `resource_name` — **required**. `people/c...` or `people/me`.
+- `resource_name` — **required**. `people/c...`.
 - `person_fields` — **optional**. Fields to return; default `names, emailAddresses, phoneNumbers, organizations, memberships`.
 
 ## What it returns
