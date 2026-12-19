@@ -7,10 +7,11 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.2] — 2026-12-19
+
 ### Changed
 
 - `get_contact` no longer offers `people/me` (the signed-in user's own profile) in its description: reading it needs the `profile` scope, which the in-chat login does not request, so the call failed with 403.
-
 - Docs: `logout` deletes only the local login and no longer revokes the app's access at Google, and logging in under another account no longer revokes the previous one (`@a1-x-tech/mcp-google-auth` 0.1.6). Google revokes access for the whole OAuth app at once, so a revoke also disconnected the user's other servers.
 
 ## [1.2.1] — 2026-11-28
@@ -164,7 +165,8 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
   `update_contact` / `batch_update_contacts` (like `nickname`/`notes`); previously
   clearing it required `raw_request`.
 
-[Unreleased]: https://github.com/A1-x-Tech/mcp-google-contacts/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/A1-x-Tech/mcp-google-contacts/compare/v1.2.2...HEAD
+[1.2.2]: https://github.com/A1-x-Tech/mcp-google-contacts/releases/tag/v1.2.2
 [1.2.1]: https://github.com/A1-x-Tech/mcp-google-contacts/releases/tag/v1.2.1
 [1.2.0]: https://github.com/A1-x-Tech/mcp-google-contacts/releases/tag/v1.2.0
 [1.1.2]: https://github.com/A1-x-Tech/mcp-google-contacts/releases/tag/v1.1.2
