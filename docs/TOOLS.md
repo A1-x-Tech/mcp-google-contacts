@@ -10,8 +10,7 @@ client maps them to the wire Person shape (`names[].givenName`,
 entirely on its own.
 
 Contacts are addressed by their full **resource name** exactly as the API
-returns it — `people/c1234567890` (or `people/me` for the caller's own profile
-in `get_contact`); groups by `contactGroups/<id>`; other contacts by
+returns it — `people/c1234567890`; groups by `contactGroups/<id>`; other contacts by
 `otherContacts/<id>`.
 
 **Field masks:** every read returns ONLY the fields named in
